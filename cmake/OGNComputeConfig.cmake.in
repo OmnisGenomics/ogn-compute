@@ -1,0 +1,9 @@
+@PACKAGE_INIT@
+
+include("${CMAKE_CURRENT_LIST_DIR}/OGNComputeDivsufsort.cmake")
+if(NOT TARGET OGNCompute::divsufsort)
+  set(OGNCompute_FOUND FALSE)
+  return()
+endif()
+include("${CMAKE_CURRENT_LIST_DIR}/OGNComputeTargets.cmake")
+check_required_components(OGNCompute)

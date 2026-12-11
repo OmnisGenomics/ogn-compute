@@ -1,0 +1,816 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "creationInfo": {
+    "comment": "Fixed source snapshot epoch. Covers source and its required external library. Build tools and runtime binaries are outside this source inventory.",
+    "created": "2026-12-11T00:00:00Z",
+    "creators": [
+      "Tool: OGN-Compute-source-inventory-1"
+    ]
+  },
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://spdx.org/spdxdocs/ogn-compute-0.1.0-d3af764d99c837f584eb7b7512e96f64414aa94b04b17935337b18ac136af1ed",
+  "files": [
+    {
+      "SPDXID": "SPDXRef-File-001",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "c57adea2c4991bed898c2beb59d042a490944da7"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "c46ee995c4707c0aa8ec5f066ac037acd7f713683614bc48fba3e9fa484bb85d"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./CHANGELOG.md",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-002",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "9f7aea7668902ae96899ae5d31fb8e18548f181c"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "650b4751e813afb4d2aa83550ae94c9446aab0ada3cc5d85708f354f34023eec"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./CMakeLists.txt",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-003",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "dc99a72e5a1a9eff702a4cc53104a46e0afe2343"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "fdcf6575b7c9c1e7c9b740ddc92d704d8f52b06f77468e44ac76fbb95ffface8"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./CONTRIBUTING.md",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-004",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "2b8b815229aa8a61e483fb4ba0588b8b6c491890"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./LICENSE",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-005",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "e9281e9f85d5e721b04a23627476fd2955d84e21"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "262b124bfed0a420adf5b205c262d6fe342dec4e92f8ddebf16d9da4bba8d524"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./NOTICE",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-006",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "3a7c9410e37350c7762631383fb12036ca30a2e7"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "53a8f6433911df7c0e6e11b210f16e2fd00f703978563bf29c7b66737ae9c466"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./OGN/pairhmm/pairhmm_types.hpp",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-007",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "41b296f110b1485f2665c041c751d6d394ed75b2"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "ca7a718cae64968e0591a83a80addff8e981450c698a7611063dee31afe24573"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./OGN/sw/include/OGN/sw/sw_types.hpp",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-008",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "2eb17f9c1e2570a76d2680c7f0277b256f26e047"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "ce13428e352db96d3e2d0d21e179b38969078ee88e304466999fdd09b779fe66"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./README.md",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-009",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "3d209e52f162d1c47cdfd7e6666a5bb1f429ecbe"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "bebec6cf3ce7ab7b881230f25ac11ee3ad13773768353cf4b3a7e5ebe4ba805d"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./SECURITY.md",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-010",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "9bfbdeca090bd9477e8edf310a350284a0548368"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "bee94db8d9ea1004554f2266dd00063db1e103c84381547c9a162f80b936dbc4"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./THIRD_PARTY_NOTICES.md",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-011",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "704abf5de5b49c8525b2c3d27c325c87512a172c"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1c646ebe04f3457a7abfd46082a956a9d94c6231aa0c77162a72d64074aa4099"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./cmake/OGNComputeConfig.cmake.in",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-012",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "5ba9fa9a134c1de85c247b3b844941522b5128c6"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "577bf2ee2ec37e0ed5648d24d87af702c7f8ef78aee665d8c1d1c1d11d2ffbbc"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./cmake/OGNComputeDivsufsort.cmake",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-013",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "c47fd3bbc6f409eec68ac214245d9b93d9385597"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "c370a93723ecebe588aa64bbca5782016110b9150152d0ea9394f961bc252d9c"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./docs/API.md",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-014",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "3a1fdf6d0c221467514c0620c848761997c0ebca"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "e10d7405ebc44a92dfde5d2e77c209b19c13d3ef1c18f69ac26f560cc27ebd4b"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./examples/CMakeLists.txt",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-015",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "a12759c51445d0e52a521dc15b5622e69f8ef9cd"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "455e9be84b93d8fee28ddf7c6a4c9624f688ba3ad1f912ed104a40107b9bfe25"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./examples/fm.cpp",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-016",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "5dcb33d6e9bbbcfcfaef4d370aa14b6cfed42cdc"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "a09ea5b936e95edb682d0c6716fd9ae6aa6bd4fe5aa337cec699eb82f9973eb4"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./examples/pairhmm.cpp",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-017",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "d8e6d92ee598175d3e1f5294b24d443c4ce8ff02"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "ece710f296d1470fb5c5f079f7c32ecf67e2198454daad643cf3816a55af47d2"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./examples/sw.cpp",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-018",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "d5da40d58282925b90786134640ff4451b27143e"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "b2ed59782154e5b0dc58bec9db07f890077b14665b4f8a100ee6a13291effdea"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./examples/wfa.cpp",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-019",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "d902fe25dd190235d42df95d782b2bdcfd4fa920"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "a5159e3fa6eb33bda4acfad5257973b4d606aa6d6c23c08c6723d1e19a9a4938"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./include/ogn/cpu/pairhmm_cpu.hpp",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-020",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "4e7dbd9ddb465c77e9c8081a4488c2d2482a6e7e"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "080c7772379aed5a14f476d8a2ea421411ed5b6e247c66dd5eca6fc751d45393"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./include/ogn/cpu/sw_affine_cpu.hpp",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-021",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "46e31662e735ba25579b57849217fb4622d8f275"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "b8e24da4ddfe3671079b40564c4d42c5c168221ea4cfbe3297b0fced0cd6e86f"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./include/ogn/cpu/wfa_affine_cpu.hpp",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-022",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "bc4e2d936b40cf71deed4df9a97752aa8228526b"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "0c98e704885ff37f7f5bf7bfcf028f18cbcbebe030bb9088c0b7163ff024cf56"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./include/ogn/fm/fm_index.hpp",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-023",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "7552aada5e57a1a79744ce26074c0d5d70b3b468"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "a1e923d8343cd5669a0d979629be16f988e3c1461e67a3e485779f23dd2457d7"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./scripts/run_tests_cpu.sh",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-024",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "afbd49cc6286c8d42a7da50484be32adb830de33"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "c8fb3a0fde32af86516e95e70c0eee2434285938643a1d7cd652df1b1c48970b"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./src/cpu/pairhmm_cpu.cpp",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-025",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "860fd4e5f51e273acde230a00a51156af0dc3d4a"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "3f0c64c1a3e9e30eac082d25c10c85e910c15e75ff424da42d3fd12e98f79f97"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./src/cpu/sw_affine_cpu.cpp",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-026",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "a1b5ee40ac290b57694329a842d489415580266a"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "559bfc45234ad573ecc2f53059c830e02a787c8ab6c4ca487c9d5f0f49fc6dd5"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./src/cpu/wfa_affine_cpu.cpp",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-027",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "92b080f3ae4a901a19e91b8d28b36b48e36c08e4"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "f54968c1358f9d659f4a87979b5a00119baca5f1475987c143938406f9fc58f8"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./src/fm/fm_index.cpp",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-028",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "e83cec818ae40e6567365867f0158e1c6ea3bf25"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "01b7d2c28fd1c4c4b4a253fb528b0e490fd9fc1cf1ae4c6a19e3a378ddcaebcd"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./tests/fm/test_fm_index.cpp",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-029",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "8420e30746adca80e7a1e8f9159f6926d4094ffa"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "4dfca792bf0dc8696c32424d91c57016cf20315fe30229f1fb47fb1a2954272a"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./tests/sw/test_sw_cpu.cpp",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-030",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "5c9756a4d30a020e0d5c3a632436a1d007149267"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d7679a37df33f3c2cc7464609670aa5ab979ecd37c6b259a3c1b97b1e7a29392"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./tests/test_pairhmm_cpu.cpp",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-031",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "6dbf22dbf2ac14008c2898fa6a76cd2f84f7a0f4"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "46986fc54855bad6dbff77f4dfa8814083a08d6ecaa1d643c40b347394bb203e"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./tests/wfa/test_wfa_cpu.cpp",
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    }
+  ],
+  "name": "ogn-compute-0.1.0",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Compute",
+      "copyrightText": "Copyright (c) 2025 Omnis Genome Nexus. All rights reserved.",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": true,
+      "licenseComments": "Proposed terms for authorized distributions only. This inventory grants no rights.",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "licenseInfoFromFiles": [
+        "NOASSERTION"
+      ],
+      "name": "OGN Compute",
+      "packageVerificationCode": {
+        "packageVerificationCodeExcludedFiles": [
+          "./SBOM.spdx.json",
+          "./MANIFEST.json"
+        ],
+        "packageVerificationCodeValue": "568c2eba32c8cca2706e57d99ff594ba063f7c9a"
+      },
+      "primaryPackagePurpose": "SOURCE",
+      "versionInfo": "0.1.0"
+    },
+    {
+      "SPDXID": "SPDXRef-libdivsufsort",
+      "copyrightText": "Copyright 2003-2008 Yuta Mori",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:deb/ubuntu/libdivsufsort3@2.0.1-6?arch=amd64",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/y-256/libdivsufsort",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "name": "libdivsufsort",
+      "primaryPackagePurpose": "LIBRARY",
+      "sourceInfo": "Externally resolved Ubuntu amd64 package used for qualification. The 32-bit API requires libdivsufsort-dev and libdivsufsort3. No dependency files bundled.",
+      "versionInfo": "2.0.1-6"
+    }
+  ],
+  "relationships": [
+    {
+      "relatedSpdxElement": "SPDXRef-Compute",
+      "relationshipType": "DESCRIBES",
+      "spdxElementId": "SPDXRef-DOCUMENT"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-libdivsufsort",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-001",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-002",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-003",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-004",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-005",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-006",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-007",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-008",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-009",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-010",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-011",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-012",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-013",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-014",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-015",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-016",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-017",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-018",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-019",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-020",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-021",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-022",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-023",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-024",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-025",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-026",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-027",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-028",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-029",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-030",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-031",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Compute"
+    }
+  ],
+  "spdxVersion": "SPDX-2.3"
+}

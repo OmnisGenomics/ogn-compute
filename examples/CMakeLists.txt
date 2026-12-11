@@ -1,0 +1,16 @@
+cmake_minimum_required(VERSION 3.20)
+project(OGNComputeExamples LANGUAGES CXX)
+
+if(CMAKE_SOURCE_DIR STREQUAL CMAKE_CURRENT_SOURCE_DIR)
+  include(CTest)
+  find_package(OGNCompute CONFIG REQUIRED)
+endif()
+
+foreach(primitive IN ITEMS sw wfa pairhmm fm)
+  set(example ogn_example_${primitive})
+  add_executable(${example} ${primitive}.cpp)
+  target_link_libraries(${example} PRIVATE OGN::Compute)
+  if(BUILD_TESTING)
+    add_test(NAME ${example} COMMAND ${example})
+  endif()
+endforeach()

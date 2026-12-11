@@ -1,0 +1,166 @@
+{
+  "files": {
+    "CHANGELOG.md": {
+      "bytes": 823,
+      "mode": "0644",
+      "sha256": "c46ee995c4707c0aa8ec5f066ac037acd7f713683614bc48fba3e9fa484bb85d"
+    },
+    "CMakeLists.txt": {
+      "bytes": 3489,
+      "mode": "0644",
+      "sha256": "650b4751e813afb4d2aa83550ae94c9446aab0ada3cc5d85708f354f34023eec"
+    },
+    "CONTRIBUTING.md": {
+      "bytes": 1458,
+      "mode": "0644",
+      "sha256": "fdcf6575b7c9c1e7c9b740ddc92d704d8f52b06f77468e44ac76fbb95ffface8"
+    },
+    "LICENSE": {
+      "bytes": 11358,
+      "mode": "0644",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "NOTICE": {
+      "bytes": 360,
+      "mode": "0644",
+      "sha256": "262b124bfed0a420adf5b205c262d6fe342dec4e92f8ddebf16d9da4bba8d524"
+    },
+    "OGN/pairhmm/pairhmm_types.hpp": {
+      "bytes": 784,
+      "mode": "0644",
+      "sha256": "53a8f6433911df7c0e6e11b210f16e2fd00f703978563bf29c7b66737ae9c466"
+    },
+    "OGN/sw/include/OGN/sw/sw_types.hpp": {
+      "bytes": 1797,
+      "mode": "0644",
+      "sha256": "ca7a718cae64968e0591a83a80addff8e981450c698a7611063dee31afe24573"
+    },
+    "README.md": {
+      "bytes": 4225,
+      "mode": "0644",
+      "sha256": "ce13428e352db96d3e2d0d21e179b38969078ee88e304466999fdd09b779fe66"
+    },
+    "SBOM.spdx.json": {
+      "bytes": 23371,
+      "mode": "0644",
+      "sha256": "1c6ac4e0ace94af84cee7c8a3ca9d64ff59f37fda104bdf5d7657b3321bc4163"
+    },
+    "SECURITY.md": {
+      "bytes": 1603,
+      "mode": "0644",
+      "sha256": "bebec6cf3ce7ab7b881230f25ac11ee3ad13773768353cf4b3a7e5ebe4ba805d"
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "bytes": 1947,
+      "mode": "0644",
+      "sha256": "bee94db8d9ea1004554f2266dd00063db1e103c84381547c9a162f80b936dbc4"
+    },
+    "cmake/OGNComputeConfig.cmake.in": {
+      "bytes": 266,
+      "mode": "0644",
+      "sha256": "1c646ebe04f3457a7abfd46082a956a9d94c6231aa0c77162a72d64074aa4099"
+    },
+    "cmake/OGNComputeDivsufsort.cmake": {
+      "bytes": 919,
+      "mode": "0644",
+      "sha256": "577bf2ee2ec37e0ed5648d24d87af702c7f8ef78aee665d8c1d1c1d11d2ffbbc"
+    },
+    "docs/API.md": {
+      "bytes": 9063,
+      "mode": "0644",
+      "sha256": "c370a93723ecebe588aa64bbca5782016110b9150152d0ea9394f961bc252d9c"
+    },
+    "examples/CMakeLists.txt": {
+      "bytes": 485,
+      "mode": "0644",
+      "sha256": "e10d7405ebc44a92dfde5d2e77c209b19c13d3ef1c18f69ac26f560cc27ebd4b"
+    },
+    "examples/fm.cpp": {
+      "bytes": 1055,
+      "mode": "0644",
+      "sha256": "455e9be84b93d8fee28ddf7c6a4c9624f688ba3ad1f912ed104a40107b9bfe25"
+    },
+    "examples/pairhmm.cpp": {
+      "bytes": 1321,
+      "mode": "0644",
+      "sha256": "a09ea5b936e95edb682d0c6716fd9ae6aa6bd4fe5aa337cec699eb82f9973eb4"
+    },
+    "examples/sw.cpp": {
+      "bytes": 1188,
+      "mode": "0644",
+      "sha256": "ece710f296d1470fb5c5f079f7c32ecf67e2198454daad643cf3816a55af47d2"
+    },
+    "examples/wfa.cpp": {
+      "bytes": 1154,
+      "mode": "0644",
+      "sha256": "b2ed59782154e5b0dc58bec9db07f890077b14665b4f8a100ee6a13291effdea"
+    },
+    "include/ogn/cpu/pairhmm_cpu.hpp": {
+      "bytes": 358,
+      "mode": "0644",
+      "sha256": "a5159e3fa6eb33bda4acfad5257973b4d606aa6d6c23c08c6723d1e19a9a4938"
+    },
+    "include/ogn/cpu/sw_affine_cpu.hpp": {
+      "bytes": 260,
+      "mode": "0644",
+      "sha256": "080c7772379aed5a14f476d8a2ea421411ed5b6e247c66dd5eca6fc751d45393"
+    },
+    "include/ogn/cpu/wfa_affine_cpu.hpp": {
+      "bytes": 1144,
+      "mode": "0644",
+      "sha256": "b8e24da4ddfe3671079b40564c4d42c5c168221ea4cfbe3297b0fced0cd6e86f"
+    },
+    "include/ogn/fm/fm_index.hpp": {
+      "bytes": 2003,
+      "mode": "0644",
+      "sha256": "0c98e704885ff37f7f5bf7bfcf028f18cbcbebe030bb9088c0b7163ff024cf56"
+    },
+    "scripts/run_tests_cpu.sh": {
+      "bytes": 718,
+      "mode": "0755",
+      "sha256": "a1e923d8343cd5669a0d979629be16f988e3c1461e67a3e485779f23dd2457d7"
+    },
+    "src/cpu/pairhmm_cpu.cpp": {
+      "bytes": 2511,
+      "mode": "0644",
+      "sha256": "c8fb3a0fde32af86516e95e70c0eee2434285938643a1d7cd652df1b1c48970b"
+    },
+    "src/cpu/sw_affine_cpu.cpp": {
+      "bytes": 2725,
+      "mode": "0644",
+      "sha256": "3f0c64c1a3e9e30eac082d25c10c85e910c15e75ff424da42d3fd12e98f79f97"
+    },
+    "src/cpu/wfa_affine_cpu.cpp": {
+      "bytes": 4075,
+      "mode": "0644",
+      "sha256": "559bfc45234ad573ecc2f53059c830e02a787c8ab6c4ca487c9d5f0f49fc6dd5"
+    },
+    "src/fm/fm_index.cpp": {
+      "bytes": 4740,
+      "mode": "0644",
+      "sha256": "f54968c1358f9d659f4a87979b5a00119baca5f1475987c143938406f9fc58f8"
+    },
+    "tests/fm/test_fm_index.cpp": {
+      "bytes": 4642,
+      "mode": "0644",
+      "sha256": "01b7d2c28fd1c4c4b4a253fb528b0e490fd9fc1cf1ae4c6a19e3a378ddcaebcd"
+    },
+    "tests/sw/test_sw_cpu.cpp": {
+      "bytes": 2250,
+      "mode": "0644",
+      "sha256": "4dfca792bf0dc8696c32424d91c57016cf20315fe30229f1fb47fb1a2954272a"
+    },
+    "tests/test_pairhmm_cpu.cpp": {
+      "bytes": 2181,
+      "mode": "0644",
+      "sha256": "d7679a37df33f3c2cc7464609670aa5ab979ecd37c6b259a3c1b97b1e7a29392"
+    },
+    "tests/wfa/test_wfa_cpu.cpp": {
+      "bytes": 4999,
+      "mode": "0644",
+      "sha256": "46986fc54855bad6dbff77f4dfa8814083a08d6ecaa1d643c40b347394bb203e"
+    }
+  },
+  "name": "OGN Compute",
+  "version": "0.1.0"
+}

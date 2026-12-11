@@ -1,0 +1,9 @@
+OGN Compute v0.1.0
+
+Copyright (c) 2025 Omnis Genome Nexus. All rights reserved.
+
+See LICENSE for the terms of authorized OGN Compute distributions. This notice records
+attribution and grants no additional rights.
+
+The FM-index implementation uses the separately installed libdivsufsort
+library. See THIRD_PARTY_NOTICES.md for its attribution and license text.

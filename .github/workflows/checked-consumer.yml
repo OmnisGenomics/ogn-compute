@@ -1,0 +1,87 @@
+name: Checked consumer qualification
+
+on:
+  pull_request:
+    paths:
+      - 'consumer/checked/**'
+      - '.github/workflows/checked-consumer.yml'
+  push:
+    branches:
+      - main
+      - consumer/checked-001
+    paths:
+      - 'consumer/checked/**'
+      - '.github/workflows/checked-consumer.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  installed-package:
+    name: Installed v0.1.0 (${{ matrix.name }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: GCC Release
+            compiler: g++
+            flags: ''
+          - name: Clang Release
+            compiler: clang++
+            flags: ''
+          - name: Clang ASan UBSan
+            compiler: clang++
+            flags: '-g -fsanitize=address,undefined -fno-sanitize-recover=all -fno-omit-frame-pointer'
+    env:
+      CXX: ${{ matrix.compiler }}
+      CXXFLAGS: ${{ matrix.flags }}
+      ASAN_OPTIONS: detect_leaks=1:halt_on_error=1
+      UBSAN_OPTIONS: halt_on_error=1:print_stacktrace=1
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libdivsufsort-dev g++ clang cmake ninja-build
+      - name: Verify wrapper and frozen source
+        shell: bash
+        run: |
+          set -euo pipefail
+          (cd consumer/checked && sha256sum --check SHA256SUMS)
+          test "$(git rev-parse 'refs/tags/v0.1.0^{commit}')" = daac145c98017e12d34d32ab310a0c36e1bc50ed
+          git worktree add --detach "$RUNNER_TEMP/ogn-v0.1.0" daac145c98017e12d34d32ab310a0c36e1bc50ed
+          (cd "$RUNNER_TEMP/ogn-v0.1.0" && sha256sum --check "$GITHUB_WORKSPACE/consumer/checked/scripts/upstream-v0.1.0.sha256")
+          python3 - "$RUNNER_TEMP/ogn-v0.1.0" <<'PY'
+          import hashlib, json, pathlib, sys
+          root = pathlib.Path(sys.argv[1])
+          manifest = json.loads((root / "MANIFEST.json").read_text())
+          for name, record in manifest["files"].items():
+              data = (root / name).read_bytes()
+              assert len(data) == record["bytes"], name
+              assert hashlib.sha256(data).hexdigest() == record["sha256"], name
+          print(f"Verified {len(manifest['files'])} frozen manifest entries")
+          PY
+      - name: Build and install exact release
+        shell: bash
+        run: |
+          set -euo pipefail
+          cmake -S "$RUNNER_TEMP/ogn-v0.1.0" -B "$RUNNER_TEMP/ogn-build" -G Ninja \
+            -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DOGN_COMPUTE_BUILD_EXAMPLES=ON
+          cmake --build "$RUNNER_TEMP/ogn-build" --parallel 2
+          ctest --test-dir "$RUNNER_TEMP/ogn-build" --output-on-failure --no-tests=error
+          cmake --install "$RUNNER_TEMP/ogn-build" --prefix "$RUNNER_TEMP/ogn-install"
+      - name: Build separate checked consumer
+        shell: bash
+        run: |
+          set -euo pipefail
+          cmake -S consumer/checked -B "$RUNNER_TEMP/checked-build" -G Ninja \
+            -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DOGN_CHECKED_BUILD_EXAMPLES=ON \
+            -DCMAKE_PREFIX_PATH="$RUNNER_TEMP/ogn-install"
+          cmake --build "$RUNNER_TEMP/checked-build" --parallel 2
+          ctest --test-dir "$RUNNER_TEMP/checked-build" --output-on-failure --no-tests=error

@@ -1,0 +1,5 @@
+Linux environment:
+Linux x86_64
+divsufsort lookup:
+not found in dynamic linker cache
+default include path header absent

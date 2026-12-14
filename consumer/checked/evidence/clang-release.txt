@@ -1,0 +1,15 @@
+include/ogn/cpu/sw_affine_cpu.hpp: OK
+include/ogn/cpu/pairhmm_cpu.hpp: OK
+OGN/sw/include/OGN/sw/sw_types.hpp: OK
+OGN/pairhmm/pairhmm_types.hpp: OK
+src/cpu/sw_affine_cpu.cpp: OK
+src/cpu/pairhmm_cpu.cpp: OK
+clang version 17.0.0 (https://github.com/swiftlang/llvm-project.git 10999b6d034fe318f3d56c83bddb6572593a8bb0)
+malformed: PASS; checks=100; SW compared result slots=0; PairHMM bitwise comparisons=0
+boundaries: PASS; checks=96; SW compared result slots=16; PairHMM bitwise comparisons=14
+equivalence: PASS; checks=10336; SW compared result slots=6752; PairHMM bitwise comparisons=3376
+preflight: PASS; checks=8
+pair=0 score=6 end=(4,3)
+pair=1 score=4 end=(2,3)
+likelihood ratio=97
+Verified-kernel subset: all 6 test invocations passed.

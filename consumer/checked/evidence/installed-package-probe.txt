@@ -1,0 +1,21 @@
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Error at CMakeLists.txt:5 (find_package):
+  Could not find a package configuration file provided by "OGNCompute"
+  (requested version 0.1.0) with any of the following names:
+
+    OGNComputeConfig.cmake
+    ogncompute-config.cmake
+
+  Add the installation prefix of "OGNCompute" to CMAKE_PREFIX_PATH or set
+  "OGNCompute_DIR" to a directory containing one of the above files.  If
+  "OGNCompute" provides a separate development package or SDK, be sure it has
+  been installed.
+
+
+-- Configuring incomplete, errors occurred!
+cmake exit=1
